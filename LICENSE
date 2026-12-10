@@ -1,0 +1,37 @@
+Rotabilia — Licenza d'uso dell'app Android
+Copyright (c) 2026 Rotabilia (rotabilia.eu). Tutti i diritti riservati.
+
+1. Concessione. È concesso gratuitamente a chiunque di scaricare, installare e usare l'app Rotabilia per Android
+   (i file .apk pubblicati in questo repository), per uso personale e non commerciale.
+
+2. Condivisione. È consentito condividere il link a questo repository o a https://rotabilia.eu/app. È consentito
+   ridistribuire i file .apk solo integri e non modificati, gratuitamente, e indicando la fonte.
+
+3. Limitazioni. Non è consentito, salvo autorizzazione scritta o nei limiti in cui la legge lo permette comunque:
+   a) modificare, decompilare o disassemblare l'app, o crearne opere derivate;
+   b) vendere l'app, includerla in prodotti o servizi a pagamento o distribuirla in versioni modificate;
+   c) usare l'app o i servizi di rotabilia.eu per estrarre in massa i dati del catalogo, o in modi che ne
+      compromettano il funzionamento.
+
+4. Servizio online. L'app usa i servizi di rotabilia.eu, soggetti ai Termini di utilizzo
+   (https://rotabilia.eu/termini) e all'Informativa sulla privacy (https://rotabilia.eu/privacy).
+   I contenuti inseriti dagli utenti restano dei rispettivi autori. I nomi e i marchi dei produttori di modelli
+   appartengono ai rispettivi titolari.
+
+5. Nessuna garanzia. L'app è fornita «così com'è», senza garanzie di alcun tipo, esplicite o implicite, comprese
+   quelle di commerciabilità, idoneità a uno scopo particolare e assenza di difetti. Si tratta di una versione di
+   prova (beta).
+
+6. Limitazione di responsabilità. Nei limiti consentiti dalla legge, gli autori non sono responsabili di danni
+   diretti o indiretti derivanti dall'uso o dall'impossibilità di usare l'app, inclusa la perdita di dati.
+
+7. Componenti di terze parti. L'app include librerie open source (tra cui Kotlin, Jetpack Compose, CameraX, Ktor, Coil,
+   Okio, ZXing, ML Kit), ciascuna soggetta alla propria licenza, che prevale per le rispettive parti.
+
+8. Legge applicabile. Questa licenza è regolata dalla legge italiana.
+
+--------------------------------------------------------------------------------------------------------------------
+English summary (the Italian text above prevails): free of charge for personal, non-commercial use; you may share
+the link and redistribute unmodified .apk files for free with attribution; no modification, reverse engineering or
+commercial redistribution; provided "as is" without warranty; third-party open source components remain under
+their own licences; governed by Italian law.
